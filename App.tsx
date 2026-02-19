@@ -8,8 +8,8 @@ import { ProductDetail } from './components/ProductDetail';
 import { Checkout } from './components/Checkout';
 import { AIShoppingAssistant } from './components/AIShoppingAssistant';
 
-// --- Static Content Pages ---
-
+// --- Static Co ntent Pages ---
+ 
 const AboutUs = () => (
   <div className="p-8 max-w-3xl mx-auto space-y-6">
     <h1 className="text-3xl font-black text-orange-600">About Annie Stores</h1>
